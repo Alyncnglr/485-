@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unilever Case Presentation</title>
+<meta name="claude:search" content="A slide-by-slide presentation website for a supply chain case study on Unilever, covering sustainable sourcing, plastic waste and regional consumer preferences. The presenter moves through full-screen slides with the arrow keys, opens speaker notes, runs a talk timer and shows backup answers for questions. It uses Unilever-blue fields, animated charts, a route-style progress bar and an illustrated sachet. Similar to a Reveal-style web deck or a scrollytelling class presentation.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="route" aria-label="Presentation parts">
+  <span class="brand">Unilever · Group 2</span>
+  <div class="line" id="line">
+    <span class="fill" id="fill"></span>
+    <button class="stop" data-go="s1"><i></i><span>Case</span></button>
+    <button class="stop" data-go="s4"><i></i><span>Problems</span></button>
+    <button class="stop" data-go="s8"><i></i><span>Strategy</span></button>
+    <button class="stop" data-go="s11"><i></i><span>Alternatives</span></button>
+    <button class="stop" data-go="s14"><i></i><span>Plan</span></button>
+  </div>
+  <div class="tools">
+    <span class="count" id="count">1 / 16</span>
+    <button class="tbtn" id="timerBtn" title="Start or pause the talk timer (T)">Timer 0:00</button>
+    <button class="tbtn" id="notesBtn" title="Speaker notes (N)">Notes</button>
+    <button class="tbtn" id="qaBtn" title="Backup answers for questions (Q)">Q&amp;A</button>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============ PART 1 · THE CASE ============ -->
+<section class="slide blue cover" id="s1" data-part="1">
+  <div>
+    <p class="part"><b>IE 485 Competitive Supply Chains · Case Study 2 · Group 2</b><span class="spk"></span></p>
+    <h1 style="margin-top:18px">Unilever</h1>
+    <p class="sub">Sustainable sourcing, waste reduction and regional adaptation in a global consumer goods supply chain</p>
+    <p class="hook">One small sachet ties all three challenges together. This is how, and what we would do about it.</p>
+    <div class="team"><span>Aleyna Cingiler</span><span>Beyza Begüm Ata</span><span>Nehir Tutal</span><span>Hakan Yıldırım</span><span>Era Nadar</span></div>
+    <p class="meta">Department of Industrial Engineering · İstanbul Bilgi University · Fall 2026</p>
+  </div>
+  <svg class="sachet" viewBox="0 0 600 520" role="img" aria-label="A shampoo sachet connected by threads to three badges: sourcing, waste and regional preferences">
+    <defs>
+      <linearGradient id="pk" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d7deff"/></linearGradient>
+      <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    </defs>
+    <ellipse cx="300" cy="462" rx="130" ry="14" fill="#0b1a7a" opacity=".35"/>
+    <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".9">
+      <path class="thread" d="M198 170 C160 168 150 150 140 132"/>
+      <path class="thread" d="M402 176 C440 170 452 160 470 150"/>
+      <path class="thread" d="M204 360 C170 380 150 392 136 402"/>
+    </g>
+    <g class="pack">
+      <path d="M196 128 C187 210 187 310 196 392 L404 392 C413 310 413 210 404 128 Z" fill="url(#pk)"/>
+      <path d="M210 140 C204 210 204 300 210 380 L236 380 C231 300 231 210 236 140 Z" fill="url(#gl)" opacity=".7"/>
+      <rect x="190" y="100" width="220" height="36" rx="6" fill="#c3ccf8"/>
+      <line x1="194" y1="118" x2="406" y2="118" stroke="#9eabef" stroke-width="30" stroke-dasharray="3 6"/>
+      <rect x="190" y="388" width="220" height="36" rx="6" fill="#c3ccf8"/>
+      <line x1="194" y1="406" x2="406" y2="406" stroke="#9eabef" stroke-width="30" stroke-dasharray="3 6"/>
+      <path d="M410 108 L398 116 L410 124 Z" fill="#1f36c7"/>
+      <rect x="222" y="196" width="156" height="128" rx="18" fill="#1f36c7"/>
+      <path d="M300 222 C290 238 282 248 282 258 A18 18 0 0 0 318 258 C318 248 310 238 300 222 Z" fill="#fff"/>
+      <text x="300" y="306" text-anchor="middle" fill="#fff" font-size="22" font-weight="700" font-family="DM Sans, sans-serif">10 ml</text>
+    </g>
+    <g transform="translate(100 104)">
+      <circle r="50" fill="#1f8a4c"/>
+      <path d="M-20 18 C-24 -8 -2 -26 24 -24 C26 0 10 22 -20 18 Z" fill="#fff"/>
+      <path d="M-14 12 L14 -14" stroke="#1f8a4c" stroke-width="3" stroke-linecap="round"/>
+      <text y="80" text-anchor="middle" fill="#fff" font-size="20" font-weight="600" font-family="DM Sans, sans-serif">Sourcing</text>
+    </g>
+    <g transform="translate(508 124)">
+      <circle r="50" fill="#e2492b"/>
+      <path d="M17 -10 A20 20 0 1 0 12 15" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+      <path d="M8 -20 L22 -12 L10 -2 Z" fill="#fff"/>
+      <text y="80" text-anchor="middle" fill="#fff" font-size="20" font-weight="600" font-family="DM Sans, sans-serif">Waste</text>
+    </g>
+    <g transform="translate(100 420)">
+      <circle r="50" fill="#fff"/>
+      <path d="M0 26 C-6 14 -18 4 -18 -6 A18 18 0 1 1 18 -6 C18 4 6 14 0 26 Z" fill="#1f36c7"/>
+      <circle cy="-6" r="6" fill="#fff"/>
+      <text y="80" text-anchor="middle" fill="#fff" font-size="20" font-weight="600" font-family="DM Sans, sans-serif">Regional tastes</text>
+    </g>
+  </svg>
+  <aside class="note" data-sec="25"><ul>
+    <li>Greet the class, say the group number and introduce all five members by name.</li>
+    <li>"Our case is Unilever. The company has three supply chain challenges: sustainable sourcing, waste reduction and adapting to regional consumer preferences."</li>
+    <li>Point at the sachet: "The key idea of our analysis is that one small sachet connects all three challenges."</li>
+  </ul></aside>
+</section>
+
+<section class="slide" id="s2" data-part="1">
+  <header>
+    <p class="part"><b>Part 1 · The case</b><span class="spk"></span></p>
+    <h2>A €50.5 billion company that sells in 190 countries</h2>
+  </header>
+  <div class="grid2">
+    <div class="figs">
+      <div class="fig-n"><b class="num" data-count="50.5" data-dec="1" data-pre="€" data-suf="bn">€50.5bn</b><span>turnover in 2025; underlying sales growth 3.5% (1.5% volume, 2.0% price)</span></div>
+      <div class="fig-n"><b class="num" data-count="400" data-pre="~">~400</b><span>brands, sold in 190 countries</span></div>
+      <div class="fig-n"><b class="num" data-count="59" data-suf="%">59%</b><span>of turnover comes from emerging markets</span></div>
+      <div class="fig-n"><b class="num" data-count="52000" data-pre="~">~52,000</b><span>suppliers and €43.2bn of spend (end-2022 data)</span></div>
+      <div class="fig-n"><b class="num" data-count="280" data-suf="+">280+</b><span>factories and 200 warehouses in over 150 countries</span></div>
+      <div class="fig-n"><b>Masters</b><span>in Gartner's Supply Chain Top 25 since 2018, confirmed in 2026</span></div>
+    </div>
+    <div class="panel">
+      <h3>Four business groups after the ice cream demerger</h3>
+      <p class="muted" style="font-size:15px;margin:6px 0 14px">Ice cream (Magnum, Ben &amp; Jerry's) became The Magnum Ice Cream Company on 6 Dec 2025. Unilever kept about 19.9%.</p>
+      <div class="stack" role="img" aria-label="Share of turnover: Beauty and Wellbeing 25%, Personal Care 26%, Home Care 23%, Foods 26%">
+        <div style="--w:25%;background:#1f36c7">25%</div>
+        <div style="--w:26%;background:#4c63e0">26%</div>
+        <div style="--w:23%;background:#1f8a4c">23%</div>
+        <div style="--w:26%;background:#e2492b">26%</div>
+      </div>
+      <div class="legend"><span><i style="background:#1f36c7"></i>Beauty &amp; Wellbeing</span><span><i style="background:#4c63e0"></i>Personal Care</span><span><i style="background:#1f8a4c"></i>Home Care</span><span><i style="background:#e2492b"></i>Foods</span></div>
+      <p style="margin-top:18px;font-size:16px">Its operating model, <b>"The Connected Supply Chain"</b>, rests on six pillars, from agility and resilience to "positive for people and planet".</p>
+    </div>
+  </div>
+  <p class="src">Sources: Unilever (2026a); Unilever (2023); Unilever (n.d.-c, n.d.-e, n.d.-f); Sharecast (2025); Gartner (2026).</p>
+  <aside class="note" data-sec="45"><ul>
+    <li>Unilever is a London-based consumer goods company: about 400 brands, 190 countries, €50.5bn turnover in 2025.</li>
+    <li>59% of turnover comes from emerging markets. Remember this number: it explains why cheap sachets matter so much.</li>
+    <li>Huge supply base: about 52,000 suppliers, €43.2bn spend, 280+ factories.</li>
+    <li>In December 2025 the ice cream business was spun off, so four business groups remain. Gartner calls its supply chain a "Master".</li>
+  </ul></aside>
+</section>
+
+<section class="slide" id="s3" data-part="1">
+  <header>
+    <p class="part"><b>Part 1 · The case</b><span class="spk"></span></p>
+    <h2>Three challenges, and EU deadlines that make them urgent</h2>
+  </header>
+  <div class="grid2">
+    <div class="three">
+      <div class="ch"><svg viewBox="-30 -30 60 60" aria-hidden="true"><circle r="28" fill="#1f8a4c"/><path d="M-12 11 C-14 -5 -1 -16 14 -15 C16 0 6 13 -12 11 Z" fill="#fff"/></svg>
+        <div><h3>Sustainable sourcing</h3><p class="muted">Prove that palm oil, soy, paper, tea and cocoa are deforestation-free and fairly produced.</p></div></div>
+      <div class="ch"><svg viewBox="-30 -30 60 60" aria-hidden="true"><circle r="28" fill="#e2492b"/><path d="M10 -6 A12 12 0 1 0 7 9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M4 -12 L13 -7 L6 -1 Z" fill="#fff"/></svg>
+        <div><h3>Waste reduction</h3><p class="muted">Cut plastic after missing two of its four original 2025 plastic goals.</p></div></div>
+      <div class="ch"><svg viewBox="-30 -30 60 60" aria-hidden="true"><circle r="28" fill="#1f36c7"/><path d="M0 15 C-4 8 -10 3 -10 -3 A10 10 0 1 1 10 -3 C10 3 4 8 0 15 Z" fill="#fff"/></svg>
+        <div><h3>Regional preferences</h3><p class="muted">Serve very different local consumers without multiplying cost and waste.</p></div></div>
+      <p class="muted" style="font-size:16px">Meanwhile markets are "subdued", currency cut 2025 turnover by 5.9%, and savings targets compete with sustainability spending.</p>
+    </div>
+    <div class="panel">
+      <h3 style="margin-bottom:14px">Why now?</h3>
+      <ol class="tl">
+        <li><time>Aug 2025</time>UN plastics treaty talks end without consensus</li>
+        <li><time>12 Aug 2026</time>EU Packaging and Packaging Waste Regulation (PPWR) starts to apply</li>
+        <li class="hot"><time>30 Dec 2026</time>EU Deforestation Regulation (EUDR) applies, no further delay. Plots must be geolocated. <span class="dd" id="eudr"></span></li>
+        <li><time>Mar 2027</time>Formal plastics treaty talks expected to resume at the earliest</li>
+        <li><time>2030</time>PPWR: all packaging recyclable, recycled content in plastic, reuse targets</li>
+      </ol>
+    </div>
+  </div>
+  <p class="src">Sources: Unilever (2026a); European Commission (n.d.-a, n.d.-b, 2026); Hogan Lovells (2026); UNEP (2025); Hutchins (2026).</p>
+  <aside class="note" data-sec="50"><ul>
+    <li>Name the three challenges from the assignment: sustainable sourcing, waste reduction, regional preferences.</li>
+    <li>Why now: the EU packaging rule (PPWR) has applied since August 2026, and the EU deforestation rule (EUDR) applies from 30 December 2026, in a few days. The Commission said there will be no more delay.</li>
+    <li>The global plastics treaty is stuck, so Unilever cannot wait for one rule for everyone.</li>
+    <li>Hand over: "[Next speaker] will now explain the three problems in detail."</li>
+  </ul></aside>
+</section>
+
+<!-- ============ PART 2 · PROBLEMS ============ -->
+<section class="slide" id="s4" data-part="2">
+  <header>
+    <p class="part"><b>Part 2 · Problem identification</b><span class="spk"></span></p>
+    <h2>Problem 1: 97% deforestation-free, but only about 62% physically certified</h2>
+  </header>
+  <div class="grid2">
+    <div class="panel">
+      <h3>Five deforestation-linked commodities, 2025</h3>
+      <p class="muted" style="font-size:15px;margin:4px 0 10px">Palm oil, paper and board, tea, soy and cocoa</p>
+      <div class="stack" role="img" aria-label="97% deforestation-free"><div style="--w:97%;background:var(--blue)">97% deforestation-free</div></div>
+      <h3 style="margin-top:24px">Key crops that met certification requirements</h3>
+      <p class="muted" style="font-size:15px;margin:4px 0 10px">81% in total, but 19 points of it are purchased credits</p>
+      <div class="stack" role="img" aria-label="62% physically certified, 19% through credits, 19% not certified">
+        <div style="--w:62%;background:var(--blue)">~62% physical</div>
+        <div class="hatch" style="--w:19%">19% credits</div>
+      </div>
+      <div class="legend"><span><i style="background:#1f36c7"></i>Certified in the physical supply</span><span><i class="hatch"></i>Matched through credits</span><span><i style="background:var(--grey)"></i>Not certified</span></div>
+    </div>
+    <div style="display:grid;gap:12px">
+      <div class="flow">
+        <div><span>Suppliers risk-assessed</span><b class="num">35,601</b></div>
+        <div><span>Classified as high risk</span><b class="num">4,917</b></div>
+        <div><span>Supplier sites with issues (3 years)</span><b class="num">2,650</b></div>
+      </div>
+      <div class="impacts">
+        <div class="imp"><h3>Market access</h3><p>Without plot geolocation, in-scope materials cannot enter the EU.</p></div>
+        <div class="imp"><h3>Cost of goods</h3><p>Verification and direct sourcing cost money: €280m+ in Indonesia since 2021.</p></div>
+        <div class="imp"><h3>Supply risk</h3><p>A known-unknown risk that must be built into decisions (Ch. 13).</p></div>
+      </div>
+    </div>
+  </div>
+  <p class="src">Sources: Unilever (n.d.-a); Unilever (2023), data at end-2022; European Commission (n.d.-b); European Forest Institute (2026). 62% = 81% − 19 points, our calculation.</p>
+  <aside class="note" data-sec="35"><ul>
+    <li>Unilever buys a lot from smallholder farmers, so the supply base is fragmented. It has mapped 55,000+ palm oil smallholder plots.</li>
+    <li>97% of five risky commodities are deforestation-free. Good, but: of the 81% that is certified, 19 points are bought credits. Physically only about 62%.</li>
+    <li>Social side: 35,601 suppliers checked, 4,917 high risk.</li>
+    <li>Impact: EU market access (EUDR), higher cost of goods, and supply and price risk.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" id="s5" data-part="2">
+  <header>
+    <p class="part"><b>Part 2 · Problem identification</b><span class="spk"></span></p>
+    <h2>Problem 2: flexible packaging is only 15% reusable, recyclable or compostable</h2>
+  </header>
+  <div class="grid2">
+    <div class="panel">
+      <h3 style="margin-bottom:16px">Plastic packaging that is reusable, recyclable or compostable, end of 2025</h3>
+      <div class="bars">
+        <div class="bar"><span>Rigid packaging</span><div class="t"><i style="--w:75%"></i></div><b class="v num">75%</b></div>
+        <div class="bar"><span>All plastic packaging</span><div class="t"><i style="--w:57%"></i></div><b class="v num">57%</b></div>
+        <div class="bar"><span>Flexible packaging, incl. sachets (28% of portfolio)</span><div class="t"><i class="c" style="--w:15%"></i></div><b class="v num">15%</b></div>
+      </div>
+      <p style="margin-top:20px;font-size:16px">In 2023, about <b>72%</b> was technically recyclable but only about <b>53%</b> was recyclable in practice. Unilever said its assumptions about new technology and recycling infrastructure "had not materialised".</p>
+    </div>
+    <div class="impacts" style="align-content:start">
+      <div class="imp"><h3>Regulatory exposure</h3><p>From 2030 the PPWR requires recyclable packaging and recycled content in plastic. Redesign is compliance, not choice.</p></div>
+      <div class="imp"><h3>Volatile packaging cost</h3><p>In 2025, recycled plastic pellets in Asia and the US cost significantly more than virgin plastic.</p></div>
+      <div class="imp"><h3>Systems it does not control</h3><p>Collection and recycling sit outside the company: a "Box A" problem where public policy matters (Ch. 14).</p></div>
+      <div class="imp"><h3>No reuse target</h3><p>Unilever calls sachets one of the hardest items to replace and has no numeric reuse target.</p></div>
+    </div>
+  </div>
+  <p class="src">Sources: Unilever (n.d.-b); Costa (2024); Staub (2024); S&amp;P Global (2025); European Commission (2026).</p>
+  <aside class="note" data-sec="35"><ul>
+    <li>Unilever set 2025 plastic goals between 2017 and 2019 and in April 2024 had to revise them.</li>
+    <li>End of 2025: 75% of rigid packaging is reusable, recyclable or compostable, but flexible packaging, like sachets, only 15%. Flexibles are 28% of the portfolio.</li>
+    <li>Impact: EU packaging rule from 2030, recycled plastic more expensive than virgin, and dependence on recycling systems Unilever does not control.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" id="s6" data-part="2">
+  <header>
+    <p class="part"><b>Part 2 · Problem identification</b><span class="spk"></span></p>
+    <h2>Problem 3: in India, "dialects, customs and rituals change every 100 km"</h2>
+  </header>
+  <div class="grid2">
+    <div style="display:grid;gap:14px">
+      <div class="figs">
+        <div class="fig-n"><b class="num" data-count="15">15</b><span>consumer clusters in India, Unilever's second-largest business (2021)</span></div>
+        <div class="fig-n"><b>1 sachet</b><span>lets low-income consumers buy small amounts often</span></div>
+      </div>
+      <div class="impacts">
+        <div class="imp"><h3>Brooke Bond tea</h3><p>Different tastes across India</p></div>
+        <div class="imp"><h3>Lux</h3><p>Perfume varies by region</p></div>
+        <div class="imp"><h3>Surf Excel</h3><p>Formula changes because water quality differs</p></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 style="margin-bottom:12px">What this does to the supply chain</h3>
+      <ul class="clean">
+        <li class="gap"><b>Variety–inventory trade-off.</b> More variants mean smaller lots, lower manufacturing efficiency and more stock (Ch. 5).</li>
+        <li class="gap"><b>Lower forecast accuracy.</b> Total demand is easy to forecast; one specific variant is not (Ch. 12).</li>
+        <li class="gap"><b>Conflict with waste goals.</b> The format that best serves price-sensitive consumers is the least circular one.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="src">Sources: Unilever (2021); D'Souza (2022); Chaudhuri (2025), as summarised in Greenpeace International (2026); Simchi-Levi et al. (2021, Ch. 5, 12).</p>
+  <aside class="note" data-sec="30"><ul>
+    <li>Unilever says that in India "dialects, customs and rituals change every 100 km". It splits India into 15 consumer clusters.</li>
+    <li>Examples: Brooke Bond tea tastes different by region, Lux perfume changes, Surf Excel formula changes with water quality.</li>
+    <li>Course link: more variants = more inventory and worse forecasts. And the sachet, which makes products affordable, is the least recyclable pack.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" id="s7" data-part="2">
+  <header>
+    <p class="part"><b>Part 2 · Problem identification</b><span class="spk"></span></p>
+    <h2>The three problems reinforce each other</h2>
+    <p class="lede">Click a link or the centre to see how one problem feeds another.</p>
+  </header>
+  <div class="grid2">
+    <div class="knot">
+      <svg viewBox="0 0 640 460" id="knot" role="img" aria-label="Three problems connected in a triangle, with volume growth in the centre">
+        <g class="lk" data-k="sw" tabindex="0"><line x1="140" y1="110" x2="500" y2="110"/><text x="320" y="92" text-anchor="middle">Outside control</text></g>
+        <g class="lk" data-k="sr" tabindex="0"><line x1="140" y1="110" x2="320" y2="390"/><text x="150" y="270" text-anchor="middle">New inputs</text></g>
+        <g class="lk sel" data-k="rw" tabindex="0"><line x1="500" y1="110" x2="320" y2="390"/><text x="500" y="270" text-anchor="middle">The sachet</text></g>
+        <g class="core" data-k="core" tabindex="0"><circle cx="320" cy="205" r="62"/><text x="320" y="200" text-anchor="middle">Volume</text><text x="320" y="226" text-anchor="middle">growth</text></g>
+        <g class="nd"><circle cx="140" cy="110" r="62"/><text x="140" y="104" text-anchor="middle">Sourcing</text><text x="140" y="128" text-anchor="middle">(1)</text></g>
+        <g class="nd"><circle cx="500" cy="110" r="62"/><text x="500" y="104" text-anchor="middle">Plastic</text><text x="500" y="128" text-anchor="middle">(2)</text></g>
+        <g class="nd"><circle cx="320" cy="390" r="62"/><text x="320" y="384" text-anchor="middle">Regional</text><text x="320" y="408" text-anchor="middle">(3)</text></g>
+      </svg>
+    </div>
+    <div class="panel explain" id="explain" aria-live="polite">
+      <h3>The sachet links regional preferences and plastic</h3>
+      <p>The same low-cost sachet that makes a shampoo affordable for a rural consumer in India or Indonesia is one of the hardest packaging formats to recycle or replace.</p>
+    </div>
+  </div>
+  <p class="src">Sources: Costa (2024); Unilever (n.d.-b); Unilever (2021); Cheng (2026); Unilever (2026a); Simchi-Levi et al. (2021, Ch. 14).</p>
+  <aside class="note" data-sec="35"><ul>
+    <li>Most important insight of Part 2: the problems are linked. Click "The sachet" first, then the centre.</li>
+    <li>Sachet: affordable for regional consumers but hardest to recycle.</li>
+    <li>Centre: a peer-reviewed study (Cheng, 2026) calls it "decoupling failure": per-unit gains are eaten by volume growth, and Unilever targets at least 2% volume growth in 2026.</li>
+    <li>Hand over: "[Next speaker] will show how Unilever handles these problems today."</li>
+  </ul></aside>
+</section>
+
+<!-- ============ PART 3 · STRATEGY ============ -->
+<section class="slide" id="s8" data-part="3">
+  <header>
+    <p class="part"><b>Part 3 · Supply chain strategy</b><span class="spk"></span></p>
+    <h2>Sourcing strategy: from buying "certified" to knowing the plot</h2>
+  </header>
+  <div class="steps">
+    <div class="step"><h3>Policy and verification</h3><p>Direct palm oil suppliers must be zero-deforestation and zero-conversion since Dec 2015</p></div>
+    <div class="step"><h3>Upstream integration</h3><b class="num">€280m+</b><p>in Unilever Oleochemicals Indonesia since 2021: closer to "make" (Ch. 9)</p></div>
+    <div class="step g"><h3>Supplier development</h3><b class="num">29,500</b><p>smallholders trained; 55,000+ plots mapped, which is EUDR data</p></div>
+    <div class="step c"><h3>Certification and credits</h3><b class="num">19 of 81</b><p>certification points come from credits, which do not link a shipment to a plot</p></div>
+    <div class="step g"><h3>Regenerative programmes</h3><b class="num">254,000 ha</b><p>since 2021, against 1 million ha by 2030</p></div>
+  </div>
+  <div class="grid2">
+    <div class="panel">
+      <h3 style="margin-bottom:14px">Regenerative agriculture must speed up about three times</h3>
+      <div class="bars">
+        <div class="bar"><span>Added per year, 2021–2025</span><div class="t"><i class="g" style="--w:34%"></i></div><b class="v num">~51,000 ha</b></div>
+        <div class="bar"><span>Needed per year, 2026–2030</span><div class="t"><i class="c" style="--w:100%"></i></div><b class="v num">~149,000 ha</b></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3 style="margin-bottom:10px">Social side</h3>
+      <ul class="clean">
+        <li>Living wage for everyone Unilever directly employs since 2020; ambition extended to the value chain</li>
+        <li>About 75% of supplier sites with issues had verified corrective action plans (end-2022)</li>
+        <li>Human rights due diligence with suppliers in seven countries, including Türkiye</li>
+      </ul>
+    </div>
+  </div>
+  <p class="src">Sources: Unilever (n.d.-a, n.d.-d); Unilever (2023); Unilever (2025b); van Tol et al. (2024). Per-year paces are our calculation.</p>
+  <aside class="note" data-sec="50"><ul>
+    <li>Unilever uses five mechanisms. Walk left to right: rules for suppliers, owning part of the palm chain in Indonesia, training smallholders, certification and credits, regenerative farming.</li>
+    <li>The direction is good: from buying "certified" toward knowing the exact plot.</li>
+    <li>Two weaknesses: credits (19 of 81 points) and regenerative farming pace. They added about 51,000 hectares a year; they need about 149,000 a year to reach 1 million by 2030.</li>
+    <li>Course view: deforestation-free sourcing is moving from Box A to Box C; regenerative farming and living incomes are still Box B.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" id="s9" data-part="3">
+  <header>
+    <p class="part"><b>Part 3 · Supply chain strategy</b><span class="spk"></span></p>
+    <h2>Waste strategy: progress comes mostly from recycling, not reuse</h2>
+  </header>
+  <div class="grid2">
+    <div class="panel">
+      <div class="yr" role="group" aria-label="Choose year">
+        <button class="pick" data-yr="2023" aria-pressed="false">End of 2023</button>
+        <button class="pick" data-yr="2025" aria-pressed="true">End of 2025</button>
+      </div>
+      <div class="score" id="score"></div>
+      <p class="legend" style="margin-top:14px"><span><i style="background:var(--blue2)"></i>Result</span><span><i style="background:var(--coral)"></i>Original 2025 goal</span></p>
+    </div>
+    <div style="display:grid;gap:14px;align-content:start">
+      <div class="panel scale">
+        <div class="sq" role="img" aria-label="Square for 152,000 tonnes with a dot for 6 tonnes"><em></em></div>
+        <div>
+          <p><b class="num">152,000+ t</b> recycled plastic bought in 2025</p>
+          <p style="margin-top:10px"><b class="num" style="color:var(--coral)">~6 t a year</b> saved by about 1,000 refill stations in Indonesia (the dot)</p>
+          <p class="muted" style="font-size:14px;margin-top:10px">Areas drawn to scale. 50+ refill pilots since 2018, still no reuse target.</p>
+        </div>
+      </div>
+      <ul class="clean" style="font-size:16px">
+        <li><b>Collection:</b> 111% of plastic sold was collected and processed</li>
+        <li><b>Design:</b> paper-based flexibles, such as Knorr stock cube wrappers in the UK</li>
+        <li><b>Advocacy:</b> calls for mandatory EPR; co-chairs the Business Coalition for a Global Plastics Treaty</li>
+        <li class="gap"><b>Pilots:</b> door-to-door refill was popular but too costly; machines were hard to service</li>
+      </ul>
+    </div>
+  </div>
+  <p class="src">Sources: Unilever (n.d.-b); Costa (2024); Staub (2024); Unilever (2025a); Greenpeace International (2026) estimates under 0.2% of packaging is reusable.</p>
+  <aside class="note" data-sec="50"><ul>
+    <li>Click "End of 2023", then "End of 2025" to show the progress.</li>
+    <li>Virgin plastic cut 18% → 29% (original goal 50%). Recycled content 22% → 25% (goal met). Reusable/recyclable/compostable 53% → 57% (goal 100%).</li>
+    <li>Right side: the big square is 152,000 tonnes of recycled plastic bought in 2025. The tiny dot is the 6 tonnes a year saved by refill in Indonesia. Reuse is still tiny.</li>
+    <li>Conclusion: Unilever improves the single-use model (recycling) rather than changing it (reuse, design).</li>
+  </ul></aside>
+</section>
+
+<section class="slide" id="s10" data-part="3">
+  <header>
+    <p class="part"><b>Part 3 · Supply chain strategy</b><span class="spk"></span></p>
+    <h2>Regional strategy: "Winning in Many Indias" puts decisions close to the customer</h2>
+  </header>
+  <div class="panel">
+    <div class="wimi">
+      <div class="st"><h3>Local factories</h3><b class="num" data-count="29">29</b><span>plants in remote areas</span></div>
+      <div class="st"><h3>Shikhar eB2B app</h3><b class="num" data-count="500000" data-suf="+">500,000+</b><span>stores connected, routes calculated</span></div>
+      <div class="st"><h3>Project Shakti</h3><b class="num" data-count="136000">136,000</b><span>women micro-entrepreneurs in 18 states</span></div>
+      <div class="st"><h3>Consumers</h3><b class="num" data-count="15">15</b><span>clusters, 16 category teams</span></div>
+    </div>
+    <div class="pipe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="grid2 even">
+    <div class="panel">
+      <h3>2020: sanitiser in 100 days</h3>
+      <p style="margin-top:8px">WiMI data showed where demand was highest. Lifebuoy raised capacity <b>30 times</b> and launched <b>17 variants in 100 days</b>. Over a decade Hindustan Unilever doubled turnover to ₹45,000 crore, about €5.1bn.</p>
+    </div>
+    <div class="panel">
+      <h3>Our assessment</h3>
+      <ul class="clean" style="margin-top:8px">
+        <li>Shikhar shares point-of-sale demand (less bullwhip, Ch. 5); Shakti is distributor integration (Ch. 8), like Coca-Cola's manual centres in East Africa</li>
+        <li class="gap">Built for growth, not waste: every local variant is a new upstream product, sold mostly in sachets</li>
+        <li>These channels could carry refill and returns</li>
+      </ul>
+    </div>
+  </div>
+  <p class="src">Sources: Unilever (2021); D'Souza (2022); Simchi-Levi et al. (2021, Ch. 5, 8, 12, 13, 14).</p>
+  <aside class="note" data-sec="50"><ul>
+    <li>Hindustan Unilever's model is called "Winning in Many Indias". Explain the chain left to right: local factories, the Shikhar ordering app with 500,000+ shops, Shakti women entrepreneurs who sell in villages.</li>
+    <li>Proof it works: in 2020 Lifebuoy made 17 sanitiser variants in 100 days.</li>
+    <li>But it was built for growth, not for waste reduction. Key point for later: these same channels could carry refill.</li>
+    <li>Hand over: "[Next speaker] will sum up the gaps and our alternatives."</li>
+  </ul></aside>
+</section>
+
+<!-- ============ PART 4 · ALTERNATIVES ============ -->
+<section class="slide" id="s11" data-part="4">
+  <header>
+    <p class="part"><b>Part 4 · Assessment and alternatives</b><span class="spk"></span></p>
+    <h2>Strong where it can measure, weak where it needs a new business model</h2>
+  </header>
+  <div class="grid2">
+    <div class="mx">
+      <div class="ay">Impact on business: negative ↔ positive</div>
+      <div class="box" id="box">
+        <div class="q a"><b>Box A</b><span>Regulation matters</span></div>
+        <div class="q c"><b>Box C</b><span>Firms invest on their own</span></div>
+        <div class="q"><b>Box D</b><span>No action</span></div>
+        <div class="q"><b>Box B</b><span>Incentives matter</span></div>
+        <button class="chip mv" data-b="def" aria-pressed="true">Deforestation-free sourcing</button>
+        <button class="chip c" data-b="pla" style="left:25%;top:41%" aria-pressed="false">Plastic and recycling</button>
+        <button class="chip g" data-b="sml" style="left:75%;top:41%" aria-pressed="false">Smallholder development</button>
+        <button class="chip g" data-b="reg" style="left:75%;top:80%" aria-pressed="false">Regenerative farming</button>
+      </div>
+      <span></span><div class="ax">Impact on society: negative ↔ positive</div>
+    </div>
+    <div style="display:grid;gap:14px;align-content:start">
+      <div class="panel explain" id="boxText" aria-live="polite"><h3>Deforestation-free sourcing: Box A → Box C</h3><p>It began as a regulation and NGO issue. Now traceability protects EU market access and reduces supply risk, so it creates business value.</p></div>
+      <div class="grid2 even" style="gap:12px">
+        <div><h3 style="font-size:18px;margin-bottom:8px">Strengths</h3><ul class="clean" style="font-size:15.5px"><li>Supplier segmentation</li><li>Palm oil integration</li><li>Smallholder mapping</li><li>Rigid packaging, 111% collection</li><li>Regional responsiveness</li></ul></div>
+        <div><h3 style="font-size:18px;margin-bottom:8px">Gaps</h3><ul class="clean" style="font-size:15.5px"><li class="gap">Credits, not physical traceability</li><li class="gap">Regenerative pace</li><li class="gap">Flexibles at 15%</li><li class="gap">Reuse not scaled, no target</li><li class="gap">SKU and sachet side effects</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <p class="src">Sources: Simchi-Levi et al. (2021, Ch. 14) CSR framework; our assessment based on Sections 3.1–3.5 of the report.</p>
+  <aside class="note" data-sec="40"><ul>
+    <li>Explain the course's CSR boxes briefly: A = good for business but bad for society, needs regulation; B = good for society but costs business, needs incentives; C = good for both.</li>
+    <li>Watch the deforestation chip move from A to C: traceability now protects market access.</li>
+    <li>Click plastic (still A, depends on regulation and infrastructure) and regenerative farming (B, needs premiums or partners).</li>
+    <li>Summary: strong where it can measure, weak where it needs new business models. That is where our alternatives aim.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" id="s12" data-part="4">
+  <header>
+    <p class="part"><b>Part 4 · Assessment and alternatives</b><span class="spk"></span></p>
+    <h2>Five alternatives, each backed by a real example</h2>
+    <div class="picks" role="group" aria-label="Filter by problem">
+      <button class="pick" data-f="all" aria-pressed="true">All</button>
+      <button class="pick" data-f="1" aria-pressed="false">Sourcing</button>
+      <button class="pick" data-f="2" aria-pressed="false">Plastic</button>
+      <button class="pick" data-f="3" aria-pressed="false">Regional</button>
+    </div>
+  </header>
+  <div class="alts" id="alts"></div>
+  <p class="src">Sources: Coca-Cola Company (2022, 2026); Unilever (2025a); Simchi-Levi et al. (2021, Ch. 5, 6, 9, 11, 13, 14); IE 485 (2026). Click a card for benefit and risk.</p>
+  <aside class="note" data-sec="55"><ul>
+    <li>Each alternative targets one gap and has a supporting example from another company. Click each card while you talk.</li>
+    <li>1 Refill inside existing channels (Coca-Cola returnables: ~16% of volume in 2020). 2 Concentrated and redesigned packs (concentrated detergents, IKEA).</li>
+    <li>3 Postponement: one common base, local finish late (Pepsi Bottling Group, our Green Organics case). 4 Risk-based traceability and portfolio contracts (Ford, HP).</li>
+    <li>5 Supplier development "sourcing districts" (Nestlé Moga: 180 farmers in 1961 to 95,000 in 2005).</li>
+  </ul></aside>
+</section>
+
+<section class="slide" id="s13" data-part="4">
+  <header>
+    <p class="part"><b>Part 4 · Assessment and alternatives</b><span class="spk"></span></p>
+    <h2>Fast actions first, long investments started now</h2>
+  </header>
+  <div class="grid2">
+    <div class="panel">
+      <h3 style="margin-bottom:14px">Time to impact (our estimate)</h3>
+      <div class="lanes">
+        <div class="lane"><b>Under 1 year</b><div><span class="tok">4 Traceability and portfolio contracts</span></div></div>
+        <div class="lane"><b>1–2 years</b><div><span class="tok">3 Postponement</span></div></div>
+        <div class="lane"><b>1–3 years</b><div><span class="tok">1 Refill in channels</span><span class="tok">2 Redesigned formats</span></div></div>
+        <div class="lane"><b>3+ years</b><div><span class="tok g">5 Supplier development</span></div></div>
+      </div>
+      <p class="muted" style="font-size:15px;margin-top:14px">Criteria: impact on the three problems, fit with existing capabilities, cost, time to impact against deadlines, risk and reversibility.</p>
+    </div>
+    <div>
+      <h3 style="margin-bottom:12px">Options we rejected</h3>
+      <ul class="rej">
+        <li><div><b>Phase out sachets quickly</b><span>59% of turnover is in emerging markets; consumers would switch to rivals' sachets, so waste moves rather than falls.</span></div></li>
+        <li><div><b>Fully integrate into plantations</b><span>Very high capital, land and social risk; integrate only the critical stage.</span></div></li>
+        <li><div><b>Rely on credits and recycling alone</b><span>No plot-level traceability; only about 53% was recyclable in practice in 2023.</span></div></li>
+        <li><div><b>Wait for a global treaty</b><span>Formal talks not before March 2027, while EU rules already apply.</span></div></li>
+        <li><div><b>Fully centralise production</b><span>Would undermine WiMI's growth; Green Organics showed hybrid beats full pooling.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="src">Sources: Unilever (2026a); Costa (2024); Hutchins (2026); Simchi-Levi et al. (2021, Ch. 9); IE 485 (2026).</p>
+  <aside class="note" data-sec="40"><ul>
+    <li>Left: how quickly each alternative works. Traceability and contracts in under a year, supplier development takes 3+ years, so it must start now.</li>
+    <li>Right: five options we rejected and why. Most important: banning sachets would just move the waste to competitors.</li>
+    <li>Hand over: "[Next speaker] will present our final recommendations."</li>
+  </ul></aside>
+</section>
+
+<!-- ============ PART 5 · RECOMMENDATIONS ============ -->
+<section class="slide" id="s14" data-part="5">
+  <header>
+    <p class="part"><b>Part 5 · Recommendations</b><span class="spk"></span></p>
+    <h2>Our plan: five actions, ordered by urgency</h2>
+  </header>
+  <div>
+    <div class="ticks"><span></span><div><span>Now</span><span>6</span><span>12</span><span>18</span><span>24</span><span>30</span><span>36 months</span></div></div>
+    <div class="gantt" id="gantt"></div>
+  </div>
+  <div class="panel det" id="det" aria-live="polite"></div>
+  <p class="src">Click a bar for actions, reasons, KPI and baseline. Sources: as in Section 5 of the report: Hogan Lovells (2026); European Forest Institute (2026); Unilever (2021, 2025a, 2026a, n.d.-a, n.d.-b); S&amp;P Global (2025); European Commission (2026); Cheng (2026); Gartner (2026); Simchi-Levi et al. (2021).</p>
+  <aside class="note" data-sec="70"><ul>
+    <li>Five actions ordered by urgency. Click R1, R2, then R4 at least; mention R3 and R5 briefly.</li>
+    <li>R1 (0–6 months): EUDR plot-level traceability. The deadline is fixed; they already have 55,000+ mapped plots. Report physical certification separately from credits.</li>
+    <li>R2: refill through Shakti and Shikhar. 12-month pilot in two clusters, priced below the sachet per ml, scale only if it works.</li>
+    <li>R3: one common base, regional finish late, plus a rule that each new variant must pay for its complexity.</li>
+    <li>R4: buy recycled plastic with a mix of long-term, option and spot contracts, like HP, and redesign flexibles. R5: report absolute tonnes and sachets, not only percentages.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" id="s15" data-part="5">
+  <header>
+    <p class="part"><b>Part 5 · Conclusion</b><span class="spk"></span></p>
+    <h2>Moving each challenge from Box A to Box C</h2>
+  </header>
+  <div class="grid2">
+    <div class="blue" style="border-radius:18px;padding:clamp(16px,2vw,28px)">
+      <div class="path" role="img" aria-label="A marker moving from Box A to Box C">
+        <div class="q" style="background:#2a43d8"><b style="color:#fff">A</b></div>
+        <div class="q" style="background:#3b52dd"><b style="color:#fff">C</b></div>
+        <div class="q" style="background:#2a43d8"><b style="color:#c9d2ff">D</b></div>
+        <div class="q" style="background:#2a43d8"><b style="color:#c9d2ff">B</b></div>
+        <span class="arrow"></span><span class="dot"></span>
+      </div>
+      <p style="margin-top:16px;color:#fff">From a cost imposed by regulation to a source of competitive advantage, using assets Unilever already owns: mapped plots, Shakti and Shikhar, collection programmes and regional clusters.</p>
+    </div>
+    <div class="prin">
+      <h3>How we would decide</h3>
+      <div><b>Secure the licence to operate first</b><span>EUDR readiness is fixed and time-bound, so it comes first.</span></div>
+      <div><b>Solve problems where they are created</b><span>Sachet waste is created in general trade, so refill should travel through the same channels.</span></div>
+      <div><b>Test before promising</b><span>The 2024 target revision showed the cost of untested assumptions. Publish a reuse target only after pilots prove the economics.</span></div>
+    </div>
+  </div>
+  <p class="src">Sources: report Section 6 (Question 1) and Section 7; Costa (2024); Simchi-Levi et al. (2021, Ch. 13, 14).</p>
+  <aside class="note" data-sec="40"><ul>
+    <li>Summary: Unilever handles the measurable parts well: 97% deforestation-free, 25% recycled plastic, a very responsive model in India.</li>
+    <li>The gaps are structural: flexible packaging, reuse at scale, credits, regenerative pace.</li>
+    <li>Our three decision principles: secure the licence to operate first, solve problems where they are created, test before promising.</li>
+    <li>Final line: "Our goal is to move each challenge from Box A to Box C."</li>
+  </ul></aside>
+</section>
+
+<section class="slide blue thanks" id="s16" data-part="5">
+  <header>
+    <p class="part"><b>IE 485 · Group 2</b></p>
+    <h2>Thank you. Questions?</h2>
+  </header>
+  <div class="figs" style="max-width:1100px">
+    <div class="fig-n"><b>30 Dec 2026</b><span>EUDR applies: plot-level traceability first</span></div>
+    <div class="fig-n"><b>15%</b><span>of flexible packaging is circular: refill and redesign</span></div>
+    <div class="fig-n"><b>15 clusters</b><span>keep local relevance, cut complexity with postponement</span></div>
+  </div>
+  <div class="team" style="margin-top:8px"><span>Aleyna Cingiler</span><span>Beyza Begüm Ata</span><span>Nehir Tutal</span><span>Hakan Yıldırım</span><span>Era Nadar</span></div>
+  <div class="btns"><button class="big" id="qaBtn2">Backup answers</button><button class="big o" data-go="refs">Sources</button></div>
+  <aside class="note" data-sec="10"><ul>
+    <li>Thank the audience and invite questions. Whoever owns the topic answers; others can add.</li>
+    <li>If we don't know: say so honestly and offer to look into it. Backup answers are behind the Q&amp;A button.</li>
+  </ul></aside>
+</section>
+
+</main>
+
+<section class="refs" id="refs">
+  <h2>Sources</h2>
+  <ol>
+    <li>Amat, O. (2024). <i>Case study: Unilever's Sustainable Living Plan (USLP)</i>. Universitat Pompeu Fabra, Barcelona School of Management.</li>
+    <li>Chaudhuri, S. (2025). <i>Consumed: How big brands got us hooked on plastic</i>. Blink Publishing.</li>
+    <li>Cheng, J.-H. (2026). Measuring sustainability performance in post-growth supply chain management: Insights from Unilever PLC. <i>Supply Chain Management: An International Journal</i>. <a href="https://doi.org/10.1108/SCM-08-2025-0807">doi.org/10.1108/SCM-08-2025-0807</a></li>
+    <li>Coca-Cola Company. (2022). <i>The Coca-Cola Company announces industry-leading target for reusable packaging</i> [Press release].</li>
+    <li>Coca-Cola Company. (2026, July 22). <i>How the Coca-Cola system is scaling refillable bottles around the world</i>.</li>
+    <li>Costa, P. (2024, April 30). <i>How we're aiming for greater impact with updated plastic goals</i>. Unilever.</li>
+    <li>D'Souza, S. (2022, November 21). FMCG companies in India tweak national brands to cater to local needs. <i>Business Standard</i>.</li>
+    <li>Ellen MacArthur Foundation. (2025). <i>The Global Commitment 2025 progress report</i>.</li>
+    <li>European Commission. (n.d.-a). <i>Delay until December 2026 and other developments in the implementation of the EUDR Regulation</i>. Access2Markets.</li>
+    <li>European Commission. (n.d.-b). <i>Traceability and geolocation of commodities subject to the EUDR</i>. EU Green Forum.</li>
+    <li>European Commission. (2026, August 11). <i>New EU packaging rules start to apply, including restrictions on PFAS in food-contact packaging</i>.</li>
+    <li>European Forest Institute. (2026). <i>Geolocation fact sheet</i>.</li>
+    <li>Gartner. (2026, June 17). <i>Gartner announces 2026 rankings of the Global Supply Chain Top 25</i> [Press release].</li>
+    <li>Greenpeace International. (2026, January 7). <i>What Consumed reveals about Unilever and why the company must break its sachet habit</i>.</li>
+    <li>Hogan Lovells. (2026, May 15). <i>EU Deforestation Regulation: Commission publishes simplification package ahead of December 2026 application date</i>.</li>
+    <li>Hutchins, R. (2026, August 11). One year on and the global plastics treaty "is going backwards". <i>Oceanographic</i>.</li>
+    <li>IE 485 Competitive Supply Chains. (2026). <i>In-class case studies: Amazon, Zara and Green Organics</i> [Course materials]. İstanbul Bilgi University.</li>
+    <li>IISD. (2026, February 7). <i>INC-5.3: Highlights and images for 7 February 2026</i>. Earth Negotiations Bulletin.</li>
+    <li>Latham &amp; Watkins. (2026). <i>European Packaging and Packaging Waste Regulation: Summary of provisions and new guidance</i>.</li>
+    <li>RSPO. (n.d.). <i>RSPO and legislation</i>. Roundtable on Sustainable Palm Oil.</li>
+    <li>S&amp;P Global. (2025, July 29). <i>High cost of recycled plastic pellets in Asia, US limits recycling adoption</i>.</li>
+    <li>Sharecast. (2025, December 8). <i>Unilever spins off ice cream giant Magnum</i>.</li>
+    <li>Simchi-Levi, D., Kaminsky, P., &amp; Simchi-Levi, E. (2021). <i>Designing and managing the supply chain</i> [Lecture slides, Chapters 2–14, IE 485, Fall 2026]. McGraw Hill.</li>
+    <li>Staub, C. (2024, May 1). Unilever has "fallen short" of recyclability goals. <i>Resource Recycling</i>.</li>
+    <li>UNEP. (2025, August 15). <i>Talks on global plastic pollution treaty adjourn without consensus</i> [Press release].</li>
+    <li>Unilever. (n.d.-a). <i>Nature</i>. (n.d.-b). <i>Plastics</i>. (n.d.-c). <i>The Magnum Ice Cream Company demerger</i>. (n.d.-d). <i>Palm oil</i>. (n.d.-e). <i>Supply chain</i>. (n.d.-f). <i>Unilever in the UK</i>.</li>
+    <li>Unilever. (2021, August 31). <i>Winning in many Indias: Lessons in growth from Hindustan Unilever</i>.</li>
+    <li>Unilever. (2023). <i>Unilever's supply chain</i> [Report; data as at end of 2022].</li>
+    <li>Unilever. (2025a, February 7). <i>Unilever is testing refill solutions to tackle plastic waste</i>.</li>
+    <li>Unilever. (2025b). <i>Strengthening human rights due diligence in our value chain</i>.</li>
+    <li>Unilever. (2025c). <i>Unilever sees early signs of progress on sustainability goals</i>.</li>
+    <li>Unilever. (2026a, February 12). <i>Sharper focus and disciplined execution driving competitive performance</i> [2025 full year results].</li>
+    <li>Unilever. (2026b). <i>Unilever annual report and accounts 2025</i>.</li>
+    <li>van Tol, W., Harmelink, M., &amp; Osman, N. (2024). <i>How Unilever builds and delivers its social performance strategy</i> [Case study]. PwC for WBCSD.</li>
+  </ol>
+  <p class="src">Full reference details and links are in the written report. Charts are drawn from the figures in the report; per-year paces and the 62% physical share are our calculations.</p>
+</section>
+
+<div class="notes" id="notes" aria-live="polite"><button class="x" id="notesX" aria-label="Close notes">×</button><div id="notesBody"></div></div>
+
+<dialog id="qa">
+  <div class="dlg">
+    <header><h2 style="font-size:28px">Backup answers</h2><button class="tbtn" id="qaX">Close</button></header>
+    <p class="help">Keys: <kbd>→</kbd> next · <kbd>←</kbd> back · <kbd>N</kbd> notes · <kbd>T</kbd> timer · <kbd>R</kbd> reset timer · <kbd>Q</kbd> this panel · <kbd>F</kbd> full screen</p>
+    <div id="qaList"></div>
+    <p class="help" style="margin-top:14px">If we do not know an answer: say so honestly and offer to look into it.</p>
+  </div>
+</dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>
