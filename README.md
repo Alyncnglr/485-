@@ -1,12 +1,6 @@
 # IE 485 · Case Study 2 · Unilever (Group 2)
 
-Sunum sitesi: Unilever vakası, 16 slayt, 5 bölüm (yaklaşık 11 dakika).
-
-## GitHub'a yükleme ve yayınlama
-
-1. Repo sayfasında **Add file → Upload files** ile bu klasördeki her şeyi yükle (`index.html`, `README.md`, `css/` ve `js/` klasörleri). Klasör yapısı aynı kalmalı.
-2. **Settings → Pages → Build and deployment**: Source = *Deploy from a branch*, Branch = `main`, klasör = `/ (root)` → **Save**.
-3. 1–2 dakika sonra site şu adreste açılır: `https://alyncnglr.github.io/485-/`
+Sunum sitesi: Unilever vakası, 16 slayt, 5 bölüm (=? 11 dakika).
 
 ## Sunum sırasında kısayollar
 
